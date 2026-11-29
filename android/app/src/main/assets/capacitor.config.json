@@ -1,0 +1,15 @@
+{
+	"appId": "com.darell.megan",
+	"appName": "Megan",
+	"webDir": "dist",
+	"backgroundColor": "#0f0a12",
+	"android": {
+		"allowMixedContent": true
+	},
+	"plugins": {
+		"LocalNotifications": {
+			"smallIcon": "ic_stat_megan",
+			"iconColor": "#a3e635"
+		}
+	}
+}
