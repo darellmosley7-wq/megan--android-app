@@ -1,0 +1,30 @@
+{
+  "dependencies": {
+    "@capacitor/android": "^8.6.3",
+    "@capacitor/app": "^8.1.2",
+    "@capacitor/core": "^8.6.3",
+    "@capacitor/local-notifications": "^8.3.1",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "description": "Megan \u2014 Darell's personal agent bot as a standalone, installable Android app (Capacitor). No Muse runtime, no API keys bundled.",
+  "devDependencies": {
+    "@capacitor/cli": "^8.6.3",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react": "^4.7.0",
+    "typescript": "^5.6.3",
+    "vite": "^6.3.0"
+  },
+  "name": "megan-android-app",
+  "private": true,
+  "scripts": {
+    "build": "tsc -b && vite build",
+    "cap:open": "npx cap open android",
+    "cap:sync": "npx cap sync android",
+    "dev": "vite",
+    "preview": "vite preview"
+  },
+  "type": "module",
+  "version": "1.0.0"
+}
